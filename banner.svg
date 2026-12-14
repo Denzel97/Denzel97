@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="btitle bdesc">
+<title id="btitle">Denzel Ouma Opondo. Engineer, founder, builder.</title>
+<desc id="bdesc">An editorial forest-green and warm copper personal GitHub header, with a decorative dimensional golden orbit ribbon.</desc>
+<defs>
+  <linearGradient id="background" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#101c17"/><stop offset="58%" stop-color="#14271d"/><stop offset="100%" stop-color="#07130f"/></linearGradient>
+  <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#aa774e"/><stop offset=".23" stop-color="#f3d5a7"/><stop offset=".49" stop-color="#9c6c43"/><stop offset=".73" stop-color="#ecc18a"/><stop offset="1" stop-color="#ae7b4f"/></linearGradient>
+  <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop stop-color="#537957" stop-opacity=".4"/><stop offset="1" stop-color="#14271d" stop-opacity="0"/></radialGradient>
+  <pattern id="faintgrid" width="39" height="39" patternUnits="userSpaceOnUse"><path d="M39 0H0V39" stroke="#b7ba9c" stroke-opacity=".09" fill="none"/></pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+  <filter id="drop"><feDropShadow dx="1" dy="12" stdDeviation="10" flood-color="#000" flood-opacity=".4"/></filter>
+</defs>
+<rect width="1280" height="440" rx="21" fill="url(#background)"/>
+<rect width="1280" height="440" rx="21" fill="url(#faintgrid)"/>
+<rect x="0" y="0" width="1280" height="5" fill="url(#foil)"/>
+<path d="M49 65H781" stroke="#dbc09c" stroke-opacity=".27"/>
+<circle cx="1127" cy="160" r="245" fill="url(#halo)"/>
+<g transform="translate(1017 224)" opacity=".45" fill="none" stroke="#e5cb9e">
+  <circle r="180" stroke-width=".7" stroke-dasharray="3 9"/>
+  <circle r="145" stroke-width=".5"/>
+  <circle r="106" stroke-width=".7"/>
+  <path d="M-151 -60L-36 -159L118 -105L158 56L36 155L-110 104Z" stroke-width=".9" opacity=".48"/>
+  <path d="M-151 -60L118 -105L36 155L-151 -60L158 56L-36 -159L-110 104" stroke-width=".7" opacity=".35"/>
+</g>
+<g fill="none" stroke="url(#foil)" filter="url(#drop)" stroke-width="29" stroke-linecap="round">
+  <path d="M876 248C901 176 963 136 1019 169C1074 200 1084 277 1135 260C1191 243 1198 175 1147 149C1107 129 1055 141 1012 213C963 296 919 308 876 248Z"/>
+</g>
+<path d="M876 248C901 176 963 136 1019 169C1074 200 1084 277 1135 260C1191 243 1198 175 1147 149C1107 129 1055 141 1012 213C963 296 919 308 876 248Z" fill="none" stroke="#fff2cc" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="1196" cy="90" r="8" fill="#ead0a1"/><circle cx="862" cy="329" r="4" fill="#e5c49a"/>
+<rect x="51" y="40" rx="4" width="34" height="35" fill="#e4c39a"/><text x="58" y="67" font-family="Georgia,serif" font-size="31" font-weight="bold" fill="#13271c">d.</text>
+<text x="98" y="63" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="bold" letter-spacing="3.2" fill="#eadbc4">DENZEL / GITHUB PROFILE</text>
+<text x="50" y="144" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="3.7" fill="#d2b28b">ENGINEER  ·  FOUNDER  ·  PRODUCT BUILDER</text>
+<text x="46" y="219" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="bold" letter-spacing="-3.6" fill="#f5eddf">Denzel Ouma</text>
+<text x="46" y="288" font-family="Georgia,serif" font-size="76" font-style="italic" letter-spacing="-3.5" fill="url(#foil)">Opondo.</text>
+<text x="50" y="337" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#dfddcc">Making ideas <tspan font-family="Georgia,serif" font-style="italic" fill="#efd0a5">real.</tspan> Building systems that last.</text>
+<path d="M50 376H733" stroke="#ccaa80" stroke-opacity=".4"/>
+<text x="50" y="408" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="2.1" fill="#c3c7b5">NAIROBI, KENYA  /  FIKRAWORKS TECHNOLOGIES</text>
+<text x="1110" y="406" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="1.1" fill="#d5bc99">2026 — FORWARD</text>
+</svg>
